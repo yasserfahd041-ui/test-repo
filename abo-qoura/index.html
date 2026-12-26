@@ -50,6 +50,12 @@ h1{font-size:clamp(38px,6vw,72px);margin:18px 15px 45px}
 .card{padding:35px 40px;margin:28px 0;border-radius:16px}
 .item{padding:15px 2px}
 @media(max-width:600px){.heroimg img{aspect-ratio:4/3}.caption{left:8%;min-width:0}.info{padding:28px}.info>div:nth-child(2){border:0;padding:0}}
+
+.card{display:grid;grid-template-columns:1fr 1fr;column-gap:30px}
+.card h2,.card p,.card .grid{grid-column:1/-1}
+.item{align-items:center;font-size:15px}
+.price{white-space:normal;text-align:left}
+@media(max-width:600px){.card{grid-template-columns:1fr 1fr;column-gap:16px;padding:24px 18px}.item{font-size:13px;padding:12px 0}}
 </style></head><body><div class="nav"><div class="logo">أبو قورة</div><div><a href="#menu">المنيو</a><a href="#menu">الصواني</a><a href="#contact">العنوان</a><a class="gold" href="https://wa.me/201014051093">اطلب دلوقتي</a></div></div>
 <div class="kicker">حدائق أكتوبر • مشويات على الفحم</div>
 <h1>نار وفحم، وطعم يتشاف</h1>
